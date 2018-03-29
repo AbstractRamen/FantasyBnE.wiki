@@ -1,6 +1,6 @@
-MVP list
-Schema
-Routes
-Sample State
-Component Hierarchy
-Wireframes
+* MVP list
+* Schema
+* Routes
+* Sample State
+* Component Hierarchy
+* Wireframes
