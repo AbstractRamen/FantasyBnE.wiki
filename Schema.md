@@ -1,1 +1,1 @@
-(https://imgur.com/a/7ZdrA)
+https://imgur.com/a/7ZdrA
