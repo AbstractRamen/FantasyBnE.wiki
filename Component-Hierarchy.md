@@ -11,7 +11,7 @@
 * Session Form
 * Session Form Container
 
-## Profile
+## Profile Show
 
 * User Show Container
 * User Profile Container
@@ -19,7 +19,7 @@
 * User Listings Container
 * User Listing Index
 
-## Listing
+## Listing Show
 
 * User Show Container
 * User Picture Index
@@ -39,3 +39,9 @@
 
 * Listing Search Container
 * Listing Search
+* Listing Search Index (answers)
+
+## Listing Index/Results
+
+* Listing Index/Results Container
+* Listing Index/Results
