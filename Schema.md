@@ -1,3 +1,3 @@
-https://imgur.com/a/BP4Ov
+https://imgur.com/a/kPHwG
 
-[https://imgur.com/a/BP4Ov](Relational DB)
+[https://imgur.com/a/kPHwG](Relational DB)
