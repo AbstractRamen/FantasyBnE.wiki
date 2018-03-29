@@ -14,7 +14,6 @@
 ## Profile Show
 
 * User Show Container
-* User Profile Container
 * User Picture Index
 * User Listings Container
 * User Listing Index
@@ -23,6 +22,7 @@
 
 * User Show Container
 * User Picture Index
+
 * Listing Show Container
 * Listing Picture Index
 * Listing Info Container
@@ -38,10 +38,10 @@
 ## ListingsSearch
 
 * Listing Search Container
-* Listing Search
-* Listing Search Index (answers)
+* Listing Search Form
+* Listing Search Index (Answers)
 
 ## Listing Index/Results
 
 * Listing Index/Results Container
-* Listing Index/Results
+* Listing Index/Result (Pic + Info)
