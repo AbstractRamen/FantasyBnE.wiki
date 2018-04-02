@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     listing: {
@@ -51,3 +52,4 @@
     img_url: "profile.png"
   }
 }
+```
