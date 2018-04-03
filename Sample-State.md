@@ -24,18 +24,15 @@
     reviews: {
       11: {
         id: 11,
-        username: "someoneA",
-        body: "nada"
+        userId: 23
       }
       23: {
         id: 23,
-        username: "someoneB",
-        body: "nada"
+        userId: 2231
       },
       25: {
         id: 25,
-        username: "someoneC",
-        body: "nada"
+        userId: 94
       }
     }
   },
@@ -48,6 +45,10 @@
   },
   session: {
     id: 57,
+    session_token: 219312
+  },
+  user: {
+    userId: 123,
     username: "yoyoma",
     img_url: "profile.png"
   }
