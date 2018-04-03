@@ -7,6 +7,7 @@
 |name|string|not null, indexed|
 |password_digest|string|not null|
 |session_token|string|not null, unique, indexed|
+|img_url|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -17,7 +18,6 @@
 |id | integer |not null, primary key |
 |address|string|not null, unique, indexed|
 |name|string|not null, indexed|
-|availability|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -30,7 +30,7 @@
 |author_id|integer|not null|
 |listing_id|integer|not null|
 
-## Pictures
+##Pictures
 
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
@@ -40,7 +40,7 @@
 |asset_id|integer||
 |url|string|not null||
 
-## Bookings
+##Bookings
 
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
@@ -48,4 +48,4 @@
 |booker_id|integer|not null|
 |listing_id|integer|not null|
 |date_start|datetime|not null|
-|date_end|datetime|not null|## User
+|date_end|datetime|not null|
