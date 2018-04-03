@@ -4,21 +4,18 @@
     listing: {
       1: {
         id: 1,
-        pic_id: [2,12,31],
+        picId: [2,12,31],
         name: 'place',
-        amenities: 'stuff'
       },
       2: {
         id: 2,
-        pic_id: [2,12,31],
+        picId: [2,12,31],
         name: 'place',
-        amenities: 'stuff'
       },
       3: {
         id: 3,
-        pic_id: [2,12,31],
+        picId: [2,12,31],
         name: 'place',
-        amenities: 'stuff'
       }
     },
     reviews: {
@@ -45,12 +42,16 @@
   },
   session: {
     id: 57,
-    session_token: 219312
+    sessionToken: 219312
   },
   user: {
     userId: 123,
     username: "yoyoma",
-    img_url: "profile.png"
+    imgUrl: "profile.png"
+  }
+  pictures: {
+    id: 231123,
+    imgUrl: "listingProfile.png"
   }
 }
 ```
