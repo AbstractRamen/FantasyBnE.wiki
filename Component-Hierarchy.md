@@ -6,6 +6,7 @@
 * Main
 * Footer
 
+![Main Splash](https://github.com/AbstractRamen/FantasyBnE/blob/master/Main%20Splash.png)
 ## Session Form
 
 * Session Form
