@@ -18,6 +18,7 @@
 |id | integer |not null, primary key |
 |address|string|not null, unique, indexed|
 |name|string|not null, indexed|
+|description|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -37,6 +38,7 @@
 |id | integer |not null, primary key |
 |listing_id|integer|not null|
 |url|string|not null||
+|caption|text||
 
 ## Bookings
 
