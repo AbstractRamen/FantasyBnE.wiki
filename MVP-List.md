@@ -1,6 +1,12 @@
-1. Spots
-2. Bookings
-3. Spots search (by location & availability) & Google Maps on search
-4. Reviews
-5. Bonus: Messaging
-6. Bonus: User/host profiles
+1. Hosting on Heroku
+2. User Authentication
+3. Listings
+4. Booking
+5. Search
+6. Reviews
+7. README
+
+## Bonus:
+
+1. Bonus: Messaging
+2. Bonus: User/host profiles
