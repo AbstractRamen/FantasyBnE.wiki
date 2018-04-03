@@ -43,16 +43,23 @@
 
 ## Bonus:
 
-1. Bonus: Messaging
+## 1. Bonus: Bookings Index
 
-* Users can message listing owners
+* Users can manage listings (delete)
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
-2. Bonus: User/host profiles
+## 2. Bonus: User/host profiles
 
 * Users and hosts have show pages
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature
+
+## 3. Bonus: Messaging
+
+* Users can message listing owners
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
