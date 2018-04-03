@@ -1,8 +1,8 @@
-# General
+# Functional Component Hierarchy
 
 ## App
 
-* Header
+* NavBar
 * Main
 * Footer
 
