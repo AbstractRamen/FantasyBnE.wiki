@@ -27,10 +27,12 @@
 * Listing Search Form
 * Listing Search Index (Answers)
 
-## Listing Index/Results (Listings#Show)
+## Listing Index/Results (Listings#Index)
 
 * Listing Index/Results Container
 * Listing Index/Result (Pic + Info)
+
+![Listing Show Page](https://github.com/AbstractRamen/FantasyBnE/blob/master/Listing%20Show.png)
 
 ## Listing (Listing#Show) || (Category#Show)
 * Listing Show Container
