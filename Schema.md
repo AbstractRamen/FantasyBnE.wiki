@@ -35,9 +35,7 @@
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
 |id | integer |not null, primary key |
-|user_id|integer||
 |listing_id|integer||
-|asset_id|integer||
 |url|string|not null||
 
 ## Bookings
