@@ -30,7 +30,7 @@
 |author_id|integer|not null|
 |listing_id|integer|not null|
 
-##Pictures
+## Pictures
 
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
@@ -40,7 +40,7 @@
 |asset_id|integer||
 |url|string|not null||
 
-##Bookings
+## Bookings
 
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
