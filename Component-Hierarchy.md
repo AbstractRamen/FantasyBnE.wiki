@@ -34,7 +34,7 @@
 
 ![Listing Show Page](https://github.com/AbstractRamen/FantasyBnE/blob/master/Listing%20Show.png)
 
-## Listing (Listing#Show) || (Category#Show)
+## Listing (Listing#Show)
 * Listing Show Container
 * Listing Picture Index
 * Listing Info Container
