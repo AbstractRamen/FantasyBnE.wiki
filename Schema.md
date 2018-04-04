@@ -7,7 +7,6 @@
 |name|string|not null, indexed|
 |password_digest|string|not null|
 |session_token|string|not null, unique, indexed|
-|img_url|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -38,7 +37,6 @@
 |:-:|:-:|:-:|
 |id | integer |not null, primary key |
 |listing_id|integer|not null, foreign key|
-|url|string|not null||
 |caption|text||
 
 ## Bookings
