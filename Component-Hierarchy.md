@@ -44,7 +44,8 @@
 * Listing Comments/Reviews Container
 * Listing Comments/Reviews Index
 
-## Booking Form
+![Booking Modal](https://github.com/AbstractRamen/FantasyBnE/blob/master/wiki/Booking%20Modal.png)
 
+## Booking Form
 * Form Container
 * Form
