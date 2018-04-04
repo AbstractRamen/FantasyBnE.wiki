@@ -50,9 +50,5 @@
     user_id: 57,
     sessionToken: 219312
   },
-  pictures: {
-    id: 231123,
-    imgUrl: "listingProfile.png"
-  }
 }
 ```
