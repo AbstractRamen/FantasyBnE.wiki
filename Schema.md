@@ -16,6 +16,7 @@
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
 |id | integer |not null, primary key |
+|owner_id|integer|not null, foreign key|
 |address|string|not null, unique, indexed|
 |name|string|not null, indexed|
 |description|text||
@@ -36,7 +37,7 @@
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
 |id | integer |not null, primary key |
-|listing_id|integer|not null|
+|listing_id|integer|not null, foreign key|
 |url|string|not null||
 |caption|text||
 
@@ -45,7 +46,7 @@
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
 |id | integer |not null, primary key |
-|booker_id|integer|not null|
-|listing_id|integer|not null|
+|booker_id|integer|not null, foreign key|
+|listing_id|integer|not null, foreign key|
 |date_start|datetime|not null|
 |date_end|datetime|not null|
