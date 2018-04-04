@@ -6,6 +6,8 @@
         id: 1,
         picId: [2,12,31],
         name: 'place',
+        owner: {
+            userId: 4}
       },
       2: {
         id: 2,
@@ -21,7 +23,11 @@
     reviews: {
       11: {
         id: 11,
-        userId: 23
+        author: {
+           userId: 123,
+           username: "yoyoma",
+           imgUrl: "profile.png"
+           }
       }
       23: {
         id: 23,
@@ -41,14 +47,9 @@
     errorForm: ["Error"],
   },
   session: {
-    id: 57,
+    user_id: 57,
     sessionToken: 219312
   },
-  user: {
-    userId: 123,
-    username: "yoyoma",
-    imgUrl: "profile.png"
-  }
   pictures: {
     id: 231123,
     imgUrl: "listingProfile.png"
