@@ -6,7 +6,7 @@
 * Main
 * Footer
 
-![Main Splash](https://github.com/AbstractRamen/FantasyBnE/blob/master/Main%20Splash.png)
+![Main Splash](https://github.com/AbstractRamen/FantasyBnE/blob/master/wiki/Main%20Splash.png)
 ## Session Form
 
 * Session Form
@@ -19,7 +19,7 @@
 * User Listings Container
 * User Listing Index
 
-![Picture](https://github.com/AbstractRamen/FantasyBnE/blob/master/Search%20Results.png)
+![Picture](https://github.com/AbstractRamen/FantasyBnE/blob/master/wiki/Search%20Results.png)
 
 ## ListingsSearch
 
@@ -32,7 +32,7 @@
 * Listing Index/Results Container
 * Listing Index/Result (Pic + Info)
 
-![Listing Show Page](https://github.com/AbstractRamen/FantasyBnE/blob/master/Listing%20Show.png)
+![Listing Show Page](https://github.com/AbstractRamen/FantasyBnE/blob/master/wiki/Listing%20Show.png)
 
 ## Listing (Listing#Show)
 * Listing Show Container
