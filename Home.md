@@ -1,4 +1,4 @@
-[See the live demo!](https://github.com/AbstractRamen/FSProject/wiki)
+[See the live demo!](https://fantasy-bne.herokuapp.com)
 
 
 ## **Directory:**
