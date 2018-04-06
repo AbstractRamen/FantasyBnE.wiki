@@ -15,9 +15,9 @@
 |Column name|Data Type|Details|
 |:-:|:-:|:-:|
 |id | integer |not null, primary key |
-|owner_id|integer|not null, foreign key|
+|owner_id|integer|not null, foreign key, indexed|
 |address|string|not null, unique, indexed|
-|name|string|not null, indexed|
+|name|string|not null|
 |description|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
