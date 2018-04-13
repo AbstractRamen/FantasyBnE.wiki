@@ -2,15 +2,15 @@
 
 ## 2. User Authentication (4/6~ 2 days)
 
-* CRUD for user accounts
+* Create user accounts
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
 ## 3. Listings (4/8~ 2 days)
 
-* CRUD for user listings
-* Able to view listings (index + show)
+* Create/View for user listings
+* Listing creation is protected
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
@@ -33,8 +33,7 @@
 
 ## 6. Reviews (4/13~2 days)
 
-* Users can CRUD reviews on listings
-* Users can only CRUD their own reviews
+* Users can create/view reviews on listings
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
