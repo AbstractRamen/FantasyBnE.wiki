@@ -11,6 +11,7 @@
 
 * Create/View for user listings
 * Listing creation is protected
+* Users can upload photos for listings
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
